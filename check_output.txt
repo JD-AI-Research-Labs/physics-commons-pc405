@@ -1,0 +1,22 @@
+All lengths in nm, volumes in nm^3 and energies in eV
+lambda = 0.06, eta = 0.03, hbar omega_0 = 2.0
+Engineered hbar Omega(infinity) = 2.44948974
+Gradient floor = 0.0024932769
+a      V4         V_local    V_pressure V_star     q          hbarOmega  V_hom      I_hom/I_star
+0.15   0.01413717 0.04241150 0.11366282 0.13777298 no sub-bulk root
+0.20   0.03351032 0.10053096 0.21815219 0.25455159 0.15956351 2.02595724 0.48761288 0.27252182
+0.25   0.06544985 0.19634954 0.37165041 0.42288085 0.25600279 2.06894545 0.59664081 0.50235429
+0.30   0.11309734 0.33929201 0.58358225 0.65218553 0.31645301 2.10835203 0.82036380 0.63201784
+0.40   0.26808257 0.80424772 1.22044591 1.33142030 0.38802147 2.17002037 1.52299285 0.76424854
+Passed checks for 14 modes, 40000 Simpson panels per mode
+Maximum errors (relative for nonzero targets, scaled for zeros)
+central slope from charge    7.401e-10
+dipole from charge           1.819e-11
+field continuity             1.421e-14
+homogeneous root             2.220e-16
+kinetic energy               1.622e-11
+potential continuity         3.053e-15
+potential energy             8.011e-10
+wall profile                 2.220e-16
+zero charge trace            1.765e-15
+zero normal current          1.399e-14
